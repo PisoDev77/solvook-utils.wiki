@@ -4,9 +4,9 @@
 
 1. 질문 내용을 작성합니다.
    - `틀린`, `않는`, `않은` 등 부정형에 자동으로 밑줄이 생성됩니다.
-     ![질문예시01](./assets/TemplateB/question_01.PNG)
+     ![질문예시01](./assets/TemplateB/question_01.png)
    - 숫자와 `.` 사이를 자동으로 조정합니다.
-     ![질문예시02](./assets/TemplateB/question_02.PNG)
+     ![질문예시02](./assets/TemplateB/question_02.png)
 
 ## 본문
 
@@ -17,18 +17,18 @@
 - 변형될 본문의 유형을 고릅니다.
 
   1. 대괄호 굵게 ex) **[ a / b ]**
-     ![본문예시01](./assets/TemplateB/content_01.PNG)
+     ![본문예시01](./assets/TemplateB/content_01.png)
   2. 대괄호 넘버링 ex) 1) **[ a / b ]**
-     ![본문예시02](./assets/TemplateB/content_02.PNG)
+     ![본문예시02](./assets/TemplateB/content_02.png)
   3. 원 숫자 기호 ex) ② <b><u>word</u></b>
-     ![본문예시03](./assets/TemplateB/content_03.PNG)
+     ![본문예시03](./assets/TemplateB/content_03.png)
   4. 대괄호 굵게 와 원 숫자 기호 둘 다
-     ![본문예시04](./assets/TemplateB/content_04.PNG)
+     ![본문예시04](./assets/TemplateB/content_04.png)
      - `[`, `]`이 모두 있다면 '[' and ']' 와 같이 의도하지 않은 결과를 얻을 수 있습니다.
 
 - 기타 유용 기능들
   - 띄어쓰기 `[br]`
-    ![본문예시05](./assets/TemplateB/content_05.PNG)
+    ![본문예시05](./assets/TemplateB/content_05.png)
     - `[br]`이 있다면 엔터키와 같은 역할을 합니다.
 
 ### 지문
